@@ -1,0 +1,10 @@
+batch-drawing-guard/
+├── config.ini.example           # 数据库配置模板
+├── db_config.py                 # 读取配置并建立连接
+├── sql_helper.py                # 统一数据库操作（支持 SQLite / SQL Server）
+├── init_db.sql                  # 本地 SQLite 表结构初始化
+├── gui.py                       # 主程序（图形界面 + 下发校验）
+├── 图纸下发标记.bat             # 原有 BAT 脚本（标记“已下发”）
+├── 同步更新文件夹.bat           # 原有 BAT 脚本（同步资料）
+├── requirements.txt
+└── README.md
